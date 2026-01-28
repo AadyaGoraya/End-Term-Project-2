@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+}
+
+body {
+    background: black;
+    color: white;
+    overflow: hidden;
+}
+
+#hud {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 25px;
+    font-size: 18px;
+    z-index: 10;
+}
+
+#rule {
+    color: #00ffea;
+}
+
+#arena {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.shape {
+    position: absolute;
+    cursor: pointer;
+    animation: pop 0.2s ease;
+}
+
+@keyframes pop {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+
+.circle {
+    border-radius: 50%;
+}
+
+#startBtn {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    background: #00ff9d;
+    cursor: pointer;
+}
